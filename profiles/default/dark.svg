@@ -274,10 +274,10 @@
       
       
     <text x="24" y="32" font-family="'Inter Tight', sans-serif" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ TOP LANGUAGES ]</text>
-    <rect x="24" y="52" width="89.37142857142857" height="8" fill="#3178c6" rx="2" /><rect x="113.37142857142857" y="52" width="66.05714285714285" height="8" fill="#e34c26" rx="2" /><rect x="179.42857142857142" y="52" width="50.51428571428572" height="8" fill="#563d7c" rx="2" /><rect x="229.94285714285712" y="52" width="38.857142857142854" height="8" fill="#f1e05a" rx="2" /><rect x="268.79999999999995" y="52" width="27.200000000000003" height="8" fill="#3572A5" rx="2" />
+    <rect x="24" y="52" width="91.94366197183098" height="8" fill="#3178c6" rx="2" /><rect x="115.94366197183098" y="52" width="65.12676056338027" height="8" fill="#e34c26" rx="2" /><rect x="181.07042253521126" y="52" width="49.802816901408455" height="8" fill="#563d7c" rx="2" /><rect x="230.8732394366197" y="52" width="38.309859154929576" height="8" fill="#f1e05a" rx="2" /><rect x="269.1830985915493" y="52" width="26.816901408450704" height="8" fill="#3572A5" rx="2" />
       <g transform="translate(24, 80)">
         <circle cx="6" cy="-4" r="4" fill="#3178c6" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">TypeScript <tspan fill="#7a7a7a">33%</tspan></text>
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">TypeScript <tspan fill="#7a7a7a">34%</tspan></text>
       </g>
     
       <g transform="translate(160, 80)">
@@ -287,7 +287,7 @@
     
       <g transform="translate(24, 104)">
         <circle cx="6" cy="-4" r="4" fill="#563d7c" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">CSS <tspan fill="#7a7a7a">19%</tspan></text>
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">CSS <tspan fill="#7a7a7a">18%</tspan></text>
       </g>
     
       <g transform="translate(160, 104)">
